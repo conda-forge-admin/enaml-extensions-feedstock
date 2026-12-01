@@ -1,13 +1,13 @@
 {% set name = "enaml-extensions" %}
-{% set version = "0.5.0" %}
+{% set version = "0.7.0" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/{{ name | replace('-', '_') }}-{{ version }}.tar.gz
-  sha256: ae94152c6de79cdd81e90b5fca9b0ec3690a0b01bcdfa057845e4b11152b3872
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name | replace('-', '_') }}-{{ version }}.tar.gz
+  sha256: 414abe2f7e97f66aeec225ebf7d11a0275ef3fb57400e5ce2c673d63d3d30402
 
 build:
   number: 0
